@@ -10,7 +10,7 @@
 
 - 🔭 I’m currently working on a major Project (HydroSentinal)**
 
-- 📫 How to reach me **raj.savera111@gmail.com**
+- 📫 My portfolio:=  **[https://my-portfolio-1806.vercel.app/](https://my-portfolio-1806.vercel.app/)**
 
 - ⚡ Fun fact **I can do coding non stop for hours.**
 
