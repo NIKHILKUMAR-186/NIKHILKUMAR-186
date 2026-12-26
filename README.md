@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm NIKHIL KUMAR</h1>
 <!-- <h3 align="center">A passionate frontend Data science from India</h3> -->
 
-<img align="right" alt= " coding1" width="250" src="https://i.pinimg.com/originals/ef/2d/b0/ef2db0885d94fd149a4b7914923bb2a3.gif">
+<!-- <img align="right" alt= " coding1" width="250" src="https://i.pinimg.com/originals/ef/2d/b0/ef2db0885d94fd149a4b7914923bb2a3.gif"> -->
 
 
 <!-- # Hi, I'm Nikhil Kumar 👋 -->
