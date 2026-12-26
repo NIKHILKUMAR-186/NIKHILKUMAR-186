@@ -34,8 +34,8 @@ A platform that helps people find the right mentor for areas such as relationshi
 
 An IoT system for monitoring water quality in real time.
 
-**Stack:** ESP32 · MQTT · Node.js · Firebase · Supabase
-**Status:** My first learning project, no longer in active development
+**Stack:** ESP32 · MQTT · Node.js · Firebase · Supabase.
+**Status:** My first learning project, no longer in active development.
 
 [See it on my portfolio →](https://my-portfolio-1806.vercel.app/#projects)
 
@@ -66,7 +66,7 @@ An IoT system for monitoring water quality in real time.
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=NIKHILKUMAR-186&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=NIKHILKUMAR-186&theme=dark&hide_border=false)<br/>
+<!-- ![](https://streak-stats.demolab.com/?user=NIKHILKUMAR-186&theme=dark&hide_border=false)<br/> -->
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=NIKHILKUMAR-186&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
