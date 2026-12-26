@@ -1,37 +1,75 @@
 ![logo](148280039-301b677b-74e7-49f8-af75-15e7c9253d74.png)
 <h1 align="center">Hi 👋, I'm NIKHIL KUMAR</h1>
-<h3 align="center">A passionate frontend Data science from India</h3>
+<!-- <h3 align="center">A passionate frontend Data science from India</h3> -->
 
 <img align="right" alt= " coding1" width="250" src="https://i.pinimg.com/originals/ef/2d/b0/ef2db0885d94fd149a4b7914923bb2a3.gif">
 
 
+<!-- # Hi, I'm Nikhil Kumar 👋 -->
 
+**I build products where software, data and hardware meet.**
 
+B.Tech in Information Technology at MIT Muzaffarpur · BS in Data Science at IIT Madras
 
-- 🔭 I’m currently working on a major Project (HydroSentinal)**
+🟢 **Open to engineering internships**
 
-- 📫 My portfolio:=  **[https://my-portfolio-1806.vercel.app/](https://my-portfolio-1806.vercel.app/)**
+[Portfolio](https://my-portfolio-1806.vercel.app/) · [Resume](https://my-portfolio-1806.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nikhil-kumar-b288a7303) · [Email](mailto:raj.savera111@gmail.com)
 
-- ⚡ Fun fact **I can do coding non stop for hours.**
+---
 
-<h3 align="left">Connect with me:</h3>
+## 🚀 Featured Projects
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nikhil_kr_186) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/nikhil-kumar-b288a7303) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:raj.savera111@gmail.com) 
+### [Suggest Key](https://suggestkey.vercel.app/): 1:1 mentorship marketplace (startup work)
 
+A platform that helps people find the right mentor for areas such as relationships, autism support and career.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
+🔗 [Visit the website](https://suggestkey.vercel.app/)
 
+- Built a demo website in English for the startup
+- Then worked on the mobile app for the same idea, using AI-assisted development
 
+**App stack:** Flutter · Firebase
+
+### HydroSentinal: real-time water quality monitoring
+
+An IoT system for monitoring water quality in real time.
+
+**Stack:** ESP32 · MQTT · Node.js · Firebase · Supabase
+**Status:** My first learning project, no longer in active development
+
+[See it on my portfolio →](https://my-portfolio-1806.vercel.app/#projects)
+
+---
+
+## 🛠️ Toolkit
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | C, C++, Python, JavaScript, TypeScript, Dart |
+| **Web** | HTML, CSS, Firebase, Supabase |
+| **Data** | NumPy, Pandas, Statistics and Probability |
+| **IoT and Hardware** | ESP32, Arduino|
+| **Tools** | Git, GitHub, Linux, VS Code |
+
+---
+
+## 🌱 Right Now
+
+- Learning NumPy, Pandas and applied statistics
+  
+
+## 🏆 Highlight
+
+- Finalist, Hackstack 2026
+
+---
 
 # 📊 GitHub Stats:
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nikhilkumar-186&label=Profile%20views&color=0e75b6&style=flat" alt="nikhilkumar-186" /> </p><br/>
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=NIKHILKUMAR-186&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br/>
-![](https://github-readme-stats.shion.dev/api?username=NIKHILKUMAR-186&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-readme-stats.shion.dev/api?username=NIKHILKUMAR-186&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=NIKHILKUMAR-186&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=NIKHILKUMAR-186&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+---
 
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
+💬 Want to collaborate on IoT, data or full-stack projects? [Email me](mailto:raj.savera111@gmail.com).
